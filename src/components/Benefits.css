@@ -1,6 +1,6 @@
 .benefits {
   padding: 80px 0;
-  background: white;
+  background: var(--surface);
 }
 
 .benefit-grid {
@@ -24,8 +24,8 @@
 
   border-radius: 50%;
 
-  background: var(--green);
-  color: white;
+  background: var(--action-bg);
+  color: var(--action-fg);
 
   font-size: 1.7rem;
 }

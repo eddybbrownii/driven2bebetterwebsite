@@ -5,12 +5,7 @@
   min-height: 720px;
   padding: 75px 0 90px;
 
-  background: linear-gradient(
-    90deg,
-    rgba(247, 243, 235, 0.97) 0%,
-    rgba(247, 243, 235, 0.94) 55%,
-    rgba(247, 243, 235, 0.86) 100%
-  );
+  background: var(--hero-bg);
 }
 
 .hero-grid {
@@ -81,6 +76,7 @@
 
   pointer-events: none;
   user-select: none;
+  opacity:var(--collage-opacity);
 }
 
 .scale {
@@ -110,7 +106,7 @@
 .travel-photo {
   width: 165px;
 
-  border: 8px solid white;
+  border: 8px solid var(--photo-border);
   box-shadow: var(--shadow);
 }
 
@@ -150,12 +146,14 @@
   }
 
   .travel-photo {
-    opacity: 0.16;
+    opacity: var(--mobile-travel-opacity);
   }
 }
 
 @media (max-width: 560px) {
   .hero h1 {
-    font-size: 3.2rem;
+    font-size: clamp(2.4rem,10vw,3.2rem);
   }
 }
+
+.hero-grid > * { min-width:0; }

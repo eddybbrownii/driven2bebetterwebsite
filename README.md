@@ -78,3 +78,7 @@ GitHub Pages needs a workaround.
 - The "Real Life" section has no background photo (see the note in
   `RealLife.css`).
 - The footer links (Privacy Policy, Terms, Contact) don't go anywhere.
+
+## Appearance
+
+All site routes share a responsive light/dark theme. The header Theme selector offers System (follows the device), Light, and Dark; manual overrides are saved in the visitor's browser. Theme colors are centralized in `src/index.css`. When adding components, use semantic surface, text, border and action variables rather than hard-coded white or dark backgrounds. Hero panels intentionally retain high-contrast branded gradients in both themes.

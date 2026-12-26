@@ -1,7 +1,7 @@
 .assessment-card {
   padding: 42px;
 
-  background: rgba(255, 255, 255, 0.97);
+  background: var(--surface-translucent);
 
   border-radius: 24px;
   box-shadow: var(--shadow);
@@ -40,7 +40,9 @@
 
   padding: 0 16px;
 
-  border: 1px solid #ccd1d4;
+  border: 1px solid var(--field-border);
+  background:var(--surface);
+  color:var(--text);
   border-radius: 7px;
 
   font: inherit;
@@ -55,8 +57,8 @@
   border: 0;
   border-radius: 7px;
 
-  background: var(--green);
-  color: white;
+  background: var(--action-bg);
+  color: var(--action-fg);
 
   font-weight: 800;
   font-size: 0.95rem;
@@ -65,7 +67,7 @@
 }
 
 .assessment-card button:hover {
-  background: var(--green-dark);
+  background: var(--action-hover);
 }
 
 /* Shown after the form is submitted (new in the React version) */
@@ -99,6 +101,6 @@
   }
 }
 
-.assessment-card .assessment-start-link { display:block; width:100%; margin-top:24px; padding:17px 14px; border-radius:7px; color:white; background:var(--green); text-align:center; font-weight:800; font-size:.95rem; text-decoration:none; }
-.assessment-card .assessment-start-link:hover { background:var(--green-dark); }
+.assessment-card .assessment-start-link { display:block; width:100%; margin-top:24px; padding:17px 14px; border-radius:7px; color:var(--action-fg); background:var(--action-bg); text-align:center; font-weight:800; font-size:.95rem; text-decoration:none; }
+.assessment-card .assessment-start-link:hover { background:var(--action-hover); }
 .assessment-card .assessment-start-link:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
