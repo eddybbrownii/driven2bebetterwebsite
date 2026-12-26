@@ -98,3 +98,7 @@
     padding: 28px 22px;
   }
 }
+
+.assessment-card .assessment-start-link { display:block; width:100%; margin-top:24px; padding:17px 14px; border-radius:7px; color:white; background:var(--green); text-align:center; font-weight:800; font-size:.95rem; text-decoration:none; }
+.assessment-card .assessment-start-link:hover { background:var(--green-dark); }
+.assessment-card .assessment-start-link:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }

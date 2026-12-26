@@ -73,11 +73,8 @@ GitHub Pages needs a workaround.
 
 ## Not built yet
 
-- On phones (under 900px wide) the menu shows only the "Take the Assessment"
-  button, so the Videos page can't be reached from the menu on mobile.
-  A mobile menu is the next piece to build.
-- The assessment form doesn't send anywhere. `handleSubmit` in
-  `AssessmentForm.jsx` just shows a "coming soon" note.
+- The assessment and yoga pages are now available in the application. Mailchimp capture is disabled until the secure audience settings are configured and tested. See [the funnel launch checklist](docs/assessment-funnel.md).
+- Run `node tests/assessment.test.mjs` for assessment and simulated signup tests.
 - The "Real Life" section has no background photo (see the note in
   `RealLife.css`).
 - The footer links (Privacy Policy, Terms, Contact) don't go anywhere.

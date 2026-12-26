@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import './FinalCta.css'
 
 const outcomes = [
@@ -17,9 +18,9 @@ export default function FinalCta() {
           ))}
         </div>
 
-        <a href="#assessment" className="big-cta">
+        <Link to="/assessment" className="big-cta">
           LET'S GO FURTHER →
-        </a>
+        </Link>
       </div>
     </section>
   )
