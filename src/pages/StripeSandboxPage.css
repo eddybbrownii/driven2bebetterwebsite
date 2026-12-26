@@ -1,0 +1,15 @@
+.d2bb-sandbox { padding: clamp(2rem, 7vw, 5rem) 0; }
+.d2bb-sandbox-card {
+  max-width: 42rem; margin: auto; padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--surface); color: var(--text); border: 1px solid var(--line);
+  border-radius: 18px; box-shadow: var(--card-shadow);
+}
+.d2bb-sandbox-card h1 { margin: .6rem 0; color: var(--navy); font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.1; }
+.d2bb-sandbox-button {
+  margin: 1rem 0; padding: .9rem 1.25rem; background: var(--action-bg);
+  color: var(--action-fg); border: 0; border-radius: .55rem; font: inherit;
+  font-weight: 700; cursor: pointer;
+}
+.d2bb-sandbox-button:hover { background: var(--action-hover); }
+.d2bb-sandbox-button:disabled { opacity: .65; cursor: wait; }
+.d2bb-sandbox-button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
