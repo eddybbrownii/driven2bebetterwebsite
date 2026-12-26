@@ -4,6 +4,7 @@ import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import ScrollManager from './components/ScrollManager.jsx'
 
+import AboutPage from './pages/AboutPage.jsx'
 import AssessmentPage from './pages/AssessmentPage.jsx'
 import YogaPage from './pages/YogaPage.jsx'
 import HomePage from './pages/HomePage.jsx'
@@ -21,6 +22,7 @@ export default function App() {
       <main>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/assessment" element={<AssessmentPage />} />
           <Route path="/yoga" element={<YogaPage />} />
           <Route path="/videos" element={<VideosPage />} />

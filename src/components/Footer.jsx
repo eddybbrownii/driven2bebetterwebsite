@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import './Footer.css'
 
 export default function Footer() {
@@ -10,6 +11,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-links">
+          <Link to="/about">About</Link>
           <a href="#">Privacy Policy</a>
           <a href="#">Terms</a>
           <a href="#">Contact</a>
