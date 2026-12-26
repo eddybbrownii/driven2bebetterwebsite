@@ -57,8 +57,12 @@ nav .nav-cta {
 }
 
 @media (max-width: 900px) {
-  nav a:not(.nav-cta) {
+  nav a:not(.nav-cta):not(.nav-dive) {
     display: none;
+  }
+
+  .nav nav {
+    gap: 14px;
   }
 }
 
@@ -69,5 +73,15 @@ nav .nav-cta {
 
   .nav-cta {
     font-size: 0.7rem;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-block: 14px;
+  }
+
+  .nav nav {
+    flex-wrap: wrap;
   }
 }
