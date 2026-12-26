@@ -5,6 +5,7 @@ import Footer from './components/Footer.jsx'
 import ScrollManager from './components/ScrollManager.jsx'
 
 import HomePage from './pages/HomePage.jsx'
+import ConservationEventsPage from './pages/ConservationEventsPage.jsx'
 import DivingPage from './pages/DivingPage.jsx'
 import VideosPage from './pages/VideosPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
@@ -22,6 +23,7 @@ export default function App() {
           <Route path="/diving" element={<DivingPage />} />
           <Route path="/diving/padi" element={<DivingPage agency="padi" />} />
           <Route path="/diving/dan" element={<DivingPage agency="dan" />} />
+          <Route path="/conservation" element={<ConservationEventsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
