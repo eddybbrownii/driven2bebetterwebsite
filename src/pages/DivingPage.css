@@ -205,3 +205,28 @@
   .dive-pathway { flex-direction: column; align-items: stretch; }
   .dive-path-link { width: 100%; }
 }
+
+.dive-inline-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--dive-deep);
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+.dive-event-date {
+  display: block;
+  margin: 0 0 12px;
+  color: var(--dive-teal);
+  font-weight: 800;
+  font-size: 0.86rem;
+}
+.dive-event-facts {
+  display: grid;
+  gap: 5px;
+  margin: 16px 0;
+  color: var(--navy);
+  font-size: 0.92rem;
+}
+.dive-event-facts span { font-weight: 600; }
+.dive-event-status { font-weight: 600; font-size: 0.86rem; }
+.dive-source-note { margin-top: 24px; color: var(--muted); font-size: 0.9rem; }

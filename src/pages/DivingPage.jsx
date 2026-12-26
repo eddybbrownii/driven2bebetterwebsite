@@ -66,6 +66,7 @@ const interests = [
   {
     title: 'Connect with the ocean',
     text: 'Discover marine life, conservation, and responsible diving as part of a lifelong relationship with the ocean.',
+    link: '/conservation',
   },
 ]
 
@@ -138,6 +139,7 @@ export default function DivingPage({ agency }) {
               <article className="dive-card" key={interest.title}>
                 <h3>{interest.title}</h3>
                 <p>{interest.text}</p>
+                {interest.link && <Link className="dive-inline-link" to={interest.link}>Explore conservation and upcoming events →</Link>}
               </article>
             ))}
           </div>
