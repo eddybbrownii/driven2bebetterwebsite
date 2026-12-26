@@ -1,23 +1,25 @@
 .site-header {
-  background: rgba(250, 248, 243, 0.96);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 20;
 }
 
 .nav {
   min-height: 90px;
-
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  grid-template-areas: "brand links theme";
   align-items: center;
+  gap: 18px;
+  padding-block: 12px;
 }
-
 .brand {
+  grid-area: brand;
   color: var(--navy);
   text-decoration: none;
+  min-width: 0;
 }
-
 .brand-name {
   display: block;
   font-family: "Caveat", cursive;
@@ -25,63 +27,73 @@
   font-weight: 600;
   line-height: 0.9;
 }
-
 .brand-tagline {
   display: block;
   margin-top: 8px;
-
   font-size: 0.65rem;
   letter-spacing: 0.28em;
 }
-
-nav {
+.nav-links {
+  grid-area: links;
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: center;
-  gap: 28px;
+  gap: 7px clamp(10px,1.1vw,18px);
+  min-width: 0;
 }
-
-nav a {
+.nav-links a {
   color: var(--text);
   text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 600;
+  font-size: 0.79rem;
+  font-weight: 700;
   text-transform: uppercase;
+  padding-block: 8px;
+  line-height: 1.35;
 }
-
-nav .nav-cta {
-  padding: 12px 20px;
+.nav-links a:hover { color:var(--green-dark); }
+.nav-links .nav-cta {
+  padding: 11px 14px;
   border-radius: 8px;
-
-  color: white;
-  background: var(--green);
+  color: var(--action-fg);
+  background: var(--action-bg);
+  text-align:center;
 }
-
-@media (max-width: 900px) {
-  nav a:not(.nav-cta):not(.nav-dive) {
-    display: none;
-  }
-
-  .nav nav {
-    gap: 14px;
-  }
+.nav-links .nav-cta:hover { background:var(--action-hover); color:var(--action-fg); }
+.theme-control {
+  grid-area: theme;
+  display: flex;
+  align-items:center;
+  gap:6px;
+  color:var(--muted);
+  font-size:.75rem;
+  font-weight:700;
+  justify-self:end;
+  white-space:nowrap;
 }
-
+.theme-control select {
+  appearance:auto;
+  min-height:38px;
+  background:var(--surface);
+  color:var(--text);
+  border:1px solid var(--field-border);
+  border-radius:7px;
+  padding:6px 8px;
+  font-size:.82rem;
+  font-weight:600;
+  cursor:pointer;
+}
+@media (max-width: 1120px) {
+  .nav { grid-template-columns:minmax(0,1fr) auto; grid-template-areas:"brand theme" "links links"; gap:12px; }
+  .nav-links { justify-content:flex-start; gap:4px 16px; }
+}
 @media (max-width: 560px) {
-  .brand-name {
-    font-size: 1.8rem;
-  }
-
-  .nav-cta {
-    font-size: 0.7rem;
-  }
-
-  .nav {
-    flex-wrap: wrap;
-    gap: 12px;
-    padding-block: 14px;
-  }
-
-  .nav nav {
-    flex-wrap: wrap;
-  }
+  .nav { gap:12px 8px; padding-block:15px; }
+  .brand-name { font-size:clamp(1.6rem,6vw,1.9rem); }
+  .brand-tagline { font-size:.5rem; letter-spacing:.18em; }
+  .theme-control { flex-direction:column; align-items:flex-end; gap:3px; }
+  .theme-control select { min-height:38px; }
+  .nav-links { gap:4px 12px; }
+  .nav-links a { font-size:.75rem; padding-block:9px; }
+  .nav-links .nav-cta { padding:10px 12px; }
 }
