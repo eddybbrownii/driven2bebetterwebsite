@@ -5,6 +5,7 @@ const navLinks = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/#story' },
   { label: 'Videos', to: '/videos' },
+  { label: 'Diving', to: '/diving' },
   { label: 'Contact', to: '#contact' },
 ]
 
@@ -19,7 +20,7 @@ export default function Header() {
 
         <nav>
           {navLinks.map((link) => (
-            <Link key={link.to} to={link.to}>
+            <Link key={link.to} to={link.to} className={link.to === '/diving' ? 'nav-dive' : undefined}>
               {link.label}
             </Link>
           ))}
