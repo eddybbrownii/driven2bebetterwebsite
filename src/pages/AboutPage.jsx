@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router'
+import LifeChoices from '../components/LifeChoices.jsx'
 import tractorTrailer from '../assets/tractor-trailer.jpg'
 import cityBus from '../assets/city-bus.jpg'
 import './AboutPage.css'
@@ -36,6 +37,7 @@ export default function AboutPage() {
             </p>
             <p className="about-hero-detail">From behind the wheel to the yoga mat, and from land to the ocean, my journey has taught me that living well is about much more than reaching a destination.</p>
             <Link className="about-light-button" to="/assessment">Find your starting point</Link>
+            <Link className="about-life-link" to="/about#life-choices">Try the life choices assessment</Link>
           </div>
           <figure className="about-road-figure">
             <img className="about-road-main" src={tractorTrailer} alt="A tractor-trailer on the open road" />
@@ -81,6 +83,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <LifeChoices />
 
       <section className="about-section">
         <div className="container">
