@@ -6,6 +6,7 @@ import ScrollManager from './components/ScrollManager.jsx'
 
 import AssessmentPage from './pages/AssessmentPage.jsx'
 import YogaPage from './pages/YogaPage.jsx'
+import StripeSandboxPage from './pages/StripeSandboxPage.jsx'
 import HomePage from './pages/HomePage.jsx'
 import ConservationEventsPage from './pages/ConservationEventsPage.jsx'
 import DivingPage from './pages/DivingPage.jsx'
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="/diving/padi" element={<DivingPage agency="padi" />} />
           <Route path="/diving/dan" element={<DivingPage agency="dan" />} />
           <Route path="/conservation" element={<ConservationEventsPage />} />
+          <Route path="/payments/sandbox" element={<StripeSandboxPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
