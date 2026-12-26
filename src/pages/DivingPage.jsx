@@ -52,7 +52,7 @@ const pathways = {
     ],
     note: 'Eddy Brown holds DAN instructor credentials for the three courses listed above. These courses are distinct from scuba certification and do not replace professional medical care.',
   },
-]
+}
 
 const interests = [
   {
