@@ -4,7 +4,7 @@ import './Header.css'
 
 const navLinks = [
   { label: 'Home', to: '/' },
-  { label: 'About', to: '/#story' },
+  { label: 'About', to: '/about' },
   { label: 'Yoga', to: '/yoga' },
   { label: 'Videos', to: '/videos' },
   { label: 'Diving', to: '/diving' },
