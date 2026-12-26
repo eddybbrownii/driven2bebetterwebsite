@@ -28,30 +28,6 @@ const pathways = {
     ],
     note: 'Eddy Brown is a PADI Open Water Scuba Instructor. Specialty availability and applicable requirements are confirmed before training is scheduled.',
   },
-  ssi: {
-    name: 'SSI',
-    headline: 'Keep learning. Keep exploring.',
-    intro: 'Explore a future pathway for skill development, dive science, and marine ecology. Earned instructor qualifications provide a foundation for this program.',
-    status: 'Program in development. SSI course enrollment and certification are not currently offered through Driven 2 Be Better.',
-    groups: [
-      {
-        title: 'Diving foundations',
-        text: 'Learning pathways under consideration for new and returning divers.',
-        topics: ['Open Water Diver', 'Snorkel Diver', 'Scuba Skills Update'],
-      },
-      {
-        title: 'Skills and dive knowledge',
-        text: 'Focused development for divers who want to understand their equipment, their environment, and their own capabilities.',
-        topics: ['Perfect Buoyancy', 'Science of Diving', 'Computer Diving', 'Enriched Air Nitrox', 'Photo & Video', 'Stress & Rescue'],
-      },
-      {
-        title: 'Explore the living ocean',
-        text: 'Learn about marine life and why responsible diving matters.',
-        topics: ['Marine Ecology', 'Coral Identification', 'Shark Ecology'],
-      },
-    ],
-    note: 'Eddy Brown holds SSI Open Water Instructor and specialty instructor credentials. SSI teaching status and training-center affiliation must be resolved before enrolling or certifying students.',
-  },
   dan: {
     name: 'DAN',
     headline: 'Be ready when it matters.',
@@ -95,7 +71,6 @@ const interests = [
 
 const trainingLinks = [
   { to: '/diving/padi', name: 'PADI training', description: 'PRIMARY SCUBA TRAINING PATHWAY', text: 'Our first choice for building diving confidence, foundational instruction, continuing education and selected specialties.', primary: true },
-  { to: '/diving/ssi', name: 'SSI learning pathway', description: 'SECONDARY PATHWAY • IN DEVELOPMENT', text: 'An additional learning option under development for future skills, science and marine ecology education.' },
   { to: '/diving/dan', name: 'DAN emergency readiness', description: 'FIRST AID & RESPONSE', text: 'Practical education in life support, diving first aid and emergency oxygen.' },
 ]
 
@@ -173,9 +148,8 @@ export default function DivingPage({ agency }) {
         <div className="container">
           <h2>Choose your learning pathway</h2>
           <p className="dive-section-intro">
-            PADI is the primary scuba training pathway at Driven. Additional learning
-            options and emergency readiness education are available to explore separately.
-            Course availability will be confirmed as each program develops on Oʻahu.
+            PADI is our scuba training pathway at Driven. Explore DAN emergency readiness
+            separately, with course availability confirmed as each program develops on Oʻahu.
           </p>
           <div className="dive-pathways">
             {trainingLinks.map(pathway => (
