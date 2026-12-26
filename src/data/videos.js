@@ -13,12 +13,37 @@
 */
 
 export const categories = [
+  { id: 'coach-series', title: 'Coach Series' },
   { id: 'seated', title: 'Seated Movement' },
   { id: 'road', title: 'On the Road' },
   { id: 'mindfulness', title: 'Mindfulness' },
 ]
 
 export const videos = [
+  {
+    id: 'youvani-mat-talks',
+    title: "Coach Youvani’s Mat Talks",
+    description: 'Reflections from the mat on yoga, mindfulness, and taking the practice into everyday life.',
+    category: 'coach-series',
+    source: 'youtube',
+    url: '',
+  },
+  {
+    id: 'octavia-muscle-in-motion',
+    title: "Coach Octavia’s Muscle in Motion",
+    description: 'Explore muscle awareness, mobility, balance, and the mechanics of intentional movement.',
+    category: 'coach-series',
+    source: 'youtube',
+    url: '',
+  },
+  {
+    id: 'bethany-ring-talk',
+    title: "Coach Bethany’s Ring Talk",
+    description: 'Conversations from the ring about discipline, resilience, confidence, and personal growth.',
+    category: 'coach-series',
+    source: 'youtube',
+    url: '',
+  },
   {
     id: 'seated-shoulder-mobility',
     title: 'Seated Shoulder Mobility',
