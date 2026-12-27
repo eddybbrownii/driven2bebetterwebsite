@@ -48,3 +48,5 @@
     grid-template-columns: 1fr;
   }
 }
+
+.video-series-note { margin: -6px 0 22px; color: var(--muted); max-width: 66ch; }

@@ -50,3 +50,7 @@
   font-size: 1.6rem;
   color: var(--navy);
 }
+
+/* Preserve the full vertical introduction without cropping. */
+.video-frame-portrait { aspect-ratio: 9 / 16; max-width: 320px; margin-inline: auto; }
+.video-frame-portrait video { object-fit: contain; }

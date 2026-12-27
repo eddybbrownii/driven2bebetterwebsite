@@ -30,6 +30,9 @@ export default function VideosPage() {
             return (
               <div className="video-category" key={category.id}>
                 <h2>{category.title}</h2>
+                {category.id === 'coach-series' && (
+                  <p className="video-series-note">Meet the fictional, AI-assisted Driven coaches. These short introductions complement Eddy’s real-life movement instruction.</p>
+                )}
 
                 <div className="video-grid">
                   {categoryVideos.map((video) => (
