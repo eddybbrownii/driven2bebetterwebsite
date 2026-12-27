@@ -37,3 +37,21 @@
 
 .yoga-grid > *, .yoga-two-col > *, .yoga-hero-inner > * { min-width:0; }
 @media(max-width:360px) { .yoga-hero h1 { font-size:2.55rem; } }
+
+/* Keep the new practice and educational sections within the existing theme. */
+.yoga-practice-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.yoga-practice-grid .yoga-card h3 { margin-top:0; }
+.yoga-card .yoga-focus { color:var(--green-dark); font-weight:700; font-size:.9rem; margin:0 0 10px; }
+.yoga-library-callout { margin-top:24px; padding:clamp(20px,3vw,30px); background:var(--surface); border:1px solid var(--yoga-line); border-radius:12px; display:flex; align-items:center; gap:24px; justify-content:space-between; }
+.yoga-library-callout h3 { margin:0 0 8px; color:var(--navy); font-size:1.3rem; }
+.yoga-library-callout p { margin:0; color:var(--muted); max-width:68ch; }
+.yoga-library-callout .yoga-button { flex:none; }
+.yoga-text-link { display:inline-block; margin-top:14px; font-weight:700; }
+.yoga-temperature-card h3 { margin-top:0; }
+.yoga-temperature-card ul { margin:0; padding-left:1.35rem; color:var(--muted); }
+.yoga-temperature-card li + li { margin-top:10px; }
+.yoga-evidence { color:var(--muted); max-width:85ch; margin-top:22px; }
+.yoga-evidence p { margin:0 0 10px; }
+.yoga-sources { font-size:.88rem; }
+@media(max-width:850px) { .yoga-practice-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .yoga-library-callout { flex-direction:column; align-items:flex-start; } }
+@media(max-width:560px) { .yoga-practice-grid { grid-template-columns:1fr; } .yoga-library-callout .yoga-button { width:100%; } }
