@@ -3,3 +3,6 @@ dist
 *.local
 .DS_Store
 npm-debug.log*
+
+# Reassembled from tracked, integrity-checked media parts.
+/public/videos/immersive-journeys/midnight-express.mp4

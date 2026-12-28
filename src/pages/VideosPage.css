@@ -50,3 +50,32 @@
 }
 
 .video-series-note { margin: -6px 0 22px; color: var(--muted); max-width: 66ch; }
+
+/* Immersive Journeys are spacious, with familiar native playback controls. */
+.immersive-category .video-grid {
+  grid-template-columns: minmax(0, 760px);
+}
+.immersive-tagline {
+  font-family: "Caveat", cursive;
+  font-size: 1.6rem;
+  color: var(--green);
+}
+.immersive-card {
+  padding: clamp(14px, 2vw, 22px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--card-shadow);
+}
+.immersive-card .immersive-meta {
+  margin-top: 15px;
+  font-weight: 700;
+  color: var(--green-dark);
+  font-size: .9rem;
+}
+.immersive-card h3 { font-size: clamp(1.3rem, 2.5vw, 1.65rem); margin-top: 5px; }
+.immersive-card > p:not(.immersive-meta) { font-size: 1rem; }
+.immersive-card .immersive-safety { margin-top: 12px; font-size: .875rem !important; }
+.immersive-credits { margin-top: 14px; color: var(--muted); font-size: .875rem; }
+.immersive-credits summary { cursor: pointer; width: fit-content; color: var(--green-dark); }
+.immersive-credits p { line-height: 1.65; margin-top: 8px; }

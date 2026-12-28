@@ -13,6 +13,7 @@
 */
 
 export const categories = [
+  { id: 'immersive-journeys', title: 'Immersive Journeys' },
   { id: 'coach-series', title: 'Coach Series' },
   { id: 'seated', title: 'Seated Movement' },
   { id: 'road', title: 'On the Road' },
@@ -20,6 +21,20 @@ export const categories = [
 ]
 
 export const videos = [
+  {
+    id: 'midnight-express',
+    title: 'The Midnight Express',
+    description: 'Wind down with the sounds of years gone by. Authentic Shay steam locomotive recordings, misty mountains, and a quiet invitation to let the train take control. Your mind chooses the destination.',
+    category: 'immersive-journeys',
+    source: 'file',
+    url: '/videos/immersive-journeys/midnight-express.mp4',
+    poster: '/videos/immersive-journeys/midnight-express.jpg',
+    captions: '/videos/immersive-journeys/midnight-express.vtt',
+    duration: '15 minutes',
+    access: 'Free sample',
+    preload: 'none',
+    credits: true,
+  },
   {
     id: 'youvani-mat-talks',
     title: "Coach Youvani’s Mat Talks",

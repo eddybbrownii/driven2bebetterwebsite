@@ -23,7 +23,9 @@ export default function VideoPlayer({ video }) {
   if (source.type === 'video') {
     return (
       <div className={`video-frame${video.orientation === 'portrait' ? ' video-frame-portrait' : ''}`}>
-        <video src={src} poster={video.poster} aria-label={video.title || 'Video'} controls playsInline preload="metadata" />
+        <video src={src} poster={video.poster} aria-label={video.title || 'Video'} controls playsInline preload={video.preload || "metadata"}>
+          {video.captions && <track kind="captions" src={video.captions} srcLang="en" label="English" />}
+        </video>
       </div>
     )
   }
